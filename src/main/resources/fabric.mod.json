@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "spmautototem",
+  "version": "${version}",
+  "name": "SPM AutoTotem",
+  "description": "Auto totem for SPM servers.",
+  "authors": [
+    "ImPiglet",
+    "Алиса AI",
+    "nekita begimotov"
+  ],
+  "license": "MIT",
+  "icon": "assets/spmautototem/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.spm.spmautototem.client.SpmautototemClient"
+    ],
+    "modmenu": [
+      "ru.spm.spmautototem.client.config.SpmautototemModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3-",
+    "java": ">=25",
+    "fabric-api": "*",
+    "modmenu": ">=21.0.0"
+  }
+}
